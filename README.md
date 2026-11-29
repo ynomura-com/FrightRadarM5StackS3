@@ -71,3 +71,7 @@ pio device monitor
 - 座標変換は自宅を原点とした平面近似(等距円筒図法に近い簡易計算)です。20km程度の範囲であれば実用上十分な精度ですが、より高精度が必要な場合はUTM座標系などへの変更を検討してください。
 - OpenSkyのbounding box検索は矩形範囲を返すため、コード内で `haversineKm()` により円形20km以内かどうかを再フィルタしています。
 - ネットワーク取得はCore0のFreeRTOSタスクで行い、共有データは `SemaphoreHandle_t`(mutex)で保護しています。
+
+## ライセンス
+
+[MIT License](./LICENSE) のもとで公開しています。
